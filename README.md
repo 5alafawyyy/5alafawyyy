@@ -16,7 +16,7 @@
 
 ## Executive Profile
 
-**Senior Software Engineer** with **4+ years of experience** architecting and delivering **Enterprise Identity & Access Management (IAM)** solutions, **Mission-Critical System Integrations**, and **Scalable Mobile & Backend Platforms**.
+**Senior Software Engineer** with **6+ years of experience** architecting and delivering **Enterprise Identity & Access Management (IAM)** solutions, **Mission-Critical System Integrations**, and **Scalable Mobile & Backend Platforms**.
 
 I specialize in bridging enterprise security governance with high-performance software engineering—leading complex **SailPoint IdentityIQ** implementations and secure middleware integrations for tier-1 banking environments, alongside a strong track record of shipping commercial **Flutter** applications and distributed backend architectures.
 
