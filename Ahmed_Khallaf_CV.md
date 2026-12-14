@@ -1,107 +1,79 @@
-
 # Ahmed Khallaf
 
-**Flutter Developer | Mobile & Backend Enthusiast**
+**Software Engineer · IAM Engineer — SailPoint IdentityIQ · SSO · Enterprise Integrations**
 
-## 📞 Contact Information
-- **Phone:** +20 102 670 1059
-- **Email:** ahmedkhallaf1098@gmail.com
-- **GitHub:** [github.com/5alafawyyy](https://github.com/5alafawyyy)
-- **LinkedIn:** [linkedin.com/in/ahmedkhallaf98](https://www.linkedin.com/in/ahmedkhallaf98/)
-- **Location:** Nasr City, Cairo
+Cairo, Egypt · +20 102 670 1059 · [ahmedkhallaf1098@gmail.com](mailto:ahmedkhallaf1098@gmail.com) ·
+[linkedin.com/in/ahmedkhallaf98](https://www.linkedin.com/in/ahmedkhallaf98) ·
+[github.com/5alafawyyy](https://github.com/5alafawyyy) · [5alafawyyy.com](https://5alafawyyy.com)
 
----
+## Summary
+Senior software engineer with 6+ years of experience building software, now focused on Identity & Access Management (IAM)
+and enterprise integration. Designs and implements SailPoint IdentityIQ solutions — lifecycle automation, aggregation,
+correlation and provisioning — and SSO integrations for enterprise clients in regulated industries. Brings a background in
+mobile and web development and team leadership, strong root-cause troubleshooting, secure API design and clear technical
+documentation.
 
-## 💼 Professional Summary
+## Skills
+- **Identity governance:** SailPoint IdentityIQ — JML lifecycle workflows, aggregation (full and delta), correlation,
+  provisioning plans, Before/After Provisioning rules, RBAC importers, access requests
+- **Access and SSO:** PortalGuard SSO, SAML 2.0, OAuth 2.0, OpenID Connect, MFA integration design (mutual TLS),
+  Active Directory, non-human identity fundamentals
+- **Integration:** REST and SOAP web services, Oracle JDBC, pagination and partitioned aggregation, vendor questionnaire analysis
+- **Backend:** Java (Spring MVC, JSP, JDBC), BeanShell, SQL, Python (Flask), Node.js
+- **Mobile and web:** Flutter and Dart (Bloc, Cubit, MVVM, Clean Architecture), Firebase, JavaScript, HTML, CSS
+- **Tools and security:** Git, Docker, Postman; SHA-256 request signing, AES-CBC encryption, least privilege
+- **Delivery:** SIT and UAT, root-cause analysis, design documents, runbooks, stakeholder coordination
 
-Flutter Developer with over 2 years of experience in designing, developing, and launching cross-platform mobile applications for Android and iOS. Successfully delivered 8+ projects across educational, e-commerce, logistics, and service domains. Adept in integrating Firebase and RESTful APIs, with strong expertise in state management (BLoC, GetX, Provider) and clean, maintainable code. Passionate about DevOps and CI/CD.
+## Experience
 
----
+### Raya Information Technology · Oct 2025 – Present · Cairo (Hybrid)
+**Senior Software Developer, Software Architecture**
+- Design and implement IAM solutions on SailPoint IdentityIQ for enterprise clients, covering the full
+  Joiner–Mover–Leaver lifecycle, access requests and role-based access.
+- Onboard target applications through REST, SOAP and JDBC connectors, building aggregation, correlation, provisioning
+  and delta aggregation with pagination.
+- Develop Java and BeanShell rules and workflows, including guard logic that prevents duplicate or premature account provisioning.
+- Integrate enterprise applications with single sign-on using SAML 2.0 and OpenID Connect.
+- Secure integrations with request signing, encryption and certificate-based authentication.
+- Diagnose and resolve complex production issues — concurrency and locking failures, correlation mismatches,
+  provisioning errors — and turn each fix into a documented, reusable pattern.
+- Define integration architecture and technical standards across projects as part of the architecture role.
+- Lead discovery with application owners and vendors, analyse integration requirements and write design documents.
+- Coordinate SIT and UAT with security, network and infrastructure teams; build mock APIs and containerised test
+  environments to speed up delivery.
 
-## 🛠️ Skills
-- **Mobile Development:** Flutter, Dart
-- **Backend Integration:** RESTful APIs, Firebase, PHP (Laravel), Node.js (Express), Python (FastAPI)
-- **DevOps & CI/CD:** GitHub Actions, Codemagic, Fastlane, Docker
-- **State Management:** BLoC, GetX, Provider, Riverpod
-- **Frontend:** HTML, CSS, JavaScript, jQuery
-- **Cloud & Tools:** AWS (Basics), Git, GitHub, Shorebird
+### Msar Web · Aug 2022 – Oct 2025
+**Senior Flutter Developer / Team Lead** (Apr 2024 – Oct 2025, Hybrid) · **Mid-Level Flutter Developer** (Aug 2022 – Apr 2024, On-site)
+- Led the Flutter team in the senior period: planned and distributed tasks, reviewed code, mentored junior developers
+  and coordinated releases.
+- Built cross-platform Android and iOS applications from a single codebase using Clean Architecture, Bloc/Cubit and MVVM.
+- Integrated REST APIs and third-party services; used Firebase for authentication, data and push notifications.
+- Turned designs into responsive, polished interfaces, working daily with designers, product managers and backend developers.
+- Took features from requirements through testing to store release, and fixed production issues through debugging and refactoring.
 
----
+### Mutqana · Mar 2021 – Nov 2024 · Remote
+**Flutter Developer, Part-time** (2022 – Nov 2024) · **Flutter Developer Intern** (2021)
+- Developed a cross-platform learning and quiz app with multiple content categories, including trivia, language and multimedia quizzes.
+- Implemented contest and exam modes with leaderboards, social login and sharing, and coin and score systems that track user progress.
 
-## 💻 Professional Experience
+### Flutter Developer (Freelance) · Aug 2022 – Nov 2023
+- Delivered Flutter apps for independent clients end to end: requirements, UI, API integration and deployment.
 
-### Flutter Developer
-*Msar Web | Feb 2024 - Present*
-- Developed cross-platform mobile applications for iOS & Android.
-- Integrated Firebase services: Authentication, Firestore, Cloud Messaging.
-- Worked with agile teams including designers and backend developers.
-- Enhanced app performance based on user feedback.
-- Maintained Git repositories and documented development processes.
+### Frontend Developer (Freelance) · Nov 2018 – Jul 2020
+- Built responsive websites and interfaces with HTML, CSS, JavaScript and jQuery for small businesses.
 
-### Flutter Developer
-*Mutqana (Remote) | Sep 2023 - Sep 2024*
-- Built an educational quiz app with multimedia support.
-- Optimized cross-platform performance using best Flutter practices.
-- Collaborated with remote teams and integrated user feedback regularly.
-- Ensured high code quality via reviews and testing.
+## Education
+**B.Sc., Electronic Engineering — Computer Science & Engineering** — Faculty of Electronic Engineering, Menoufia University ·
+Graduated May 2022 · Graduation project: Excellent
 
----
+## Certifications
+- Non-Human Identity Fundamentals Certified Professional — Oasis · Dec 2025
+- Java Development SE — Information Technology Institute (ITI) · Jan 2023
+- Advanced Cloud DevOps Nanodegree — Udacity · Jan 2023 (AWS, CloudFormation, Docker, Kubernetes, CI/CD with CircleCI, Ansible, microservices)
+- Flutter & Dart Complete Development Course · 2023
+- Flutter Clean Architecture (Flutter 3) · 2022
+- Network Security; Computer Network Fundamentals; Ethical Hacking — ITI · Nov 2021
+- Front End Development Track — Udacity · Jul 2020
 
-## 🚀 Key Projects
-
-### EDUVA
-Interactive educational quiz app with trivia, language, audio/image, and comprehension quizzes. Features include contest modes, leaderboards, social login, and gamification.
-- **Tech Stack:** Flutter, Firebase, REST APIs
-- **Link:** [Google Play Store](https://play.google.com/store/apps/details?id=com.mutqana.eduva&hl=en) | [App Gallery](https://appgallery.huawei.com/app/C111561265?sharePrepath=ag&locale=ar_SA&source=appshare&subsource=C111561265&shareTo=com.android.bluetooth&shareFrom=appmarket&shareIds=939020438f6349699ff4a7684db4cd5a_com.android.bluetooth&callType=SHARE)
-
-### S Square / S Square Plus
-Educational platforms for video lectures via YouTube, Vimeo, and Google Drive, with custom video players and course management.
-- **Tech Stack:** Flutter, Firebase, YouTube Explode
-- **Links:**
-  - [S Square (App Store)](https://apps.apple.com/eg/app/s-square/id1591739831) | [Google Play](https://play.google.com/store/apps/details?id=com.flasherCheetah.speedAndSuccess.speed_and_success&hl=en)
-  - [S Square Plus (App Store)](https://apps.apple.com/eg/app/s-square-plus/id1636308161) | [Google Play](https://play.google.com/store/apps/details?id=com.SSquare.EgyEDUAcademy)
-
-### Fax Shipping Express
-Logistics app for shipment management, real-time tracking, and vendor-customer communication.
-- **Tech Stack:** Flutter, Firebase, Node.js
-- **Link:** [Google Play Store](https://play.google.com/store/apps/details?id=com.msar.fax_shipping_express)
-
-### Grable App
-Marketplace for marble and gravel products.
-- **Tech Stack:** Flutter, Laravel
-- **Link:** [Google Play Store](https://play.google.com/store/apps/details?id=com.msarweb.marble)
-
-### Pets Planet
-Pet care services platform with adoption, vet booking, and pet products e-commerce.
-- **Tech Stack:** Flutter, Firebase
-- **Link:** [Google Play Store](https://play.google.com/store/apps/details?id=com.khalafawy.petsplanet&hl=en&gl=US)
-
----
-
-## 🎓 Education
-
-**Bachelor of Electronic Engineering**  
-Faculty of Electronic Engineering, Menoufia University | 2017 - 2022
-
----
-
-## 📜 Certifications
-
-- **Advanced Cloud DevOps Nanodegree**, Udacity & MCIT – *2023-Present*
-- **Flutter Clean Architecture**, Udemy – *2022-Present*
-- **The Complete Flutter & Dart Development Course**, Udemy – *2022-Present*
-- **Front End Development Track**, Udacity & 1 Million Arab Coders Initiative – *2020-Present*
-
----
-
-## 🌐 Languages
-- **Arabic:** Native
-- **English:** Intermediate
-
----
-
-## 🤝 Let’s Connect
-- **Email:** ahmedkhallaf1098@gmail.com
-- **LinkedIn:** [linkedin.com/in/ahmedkhallaf98](https://www.linkedin.com/in/ahmedkhallaf98/)
-- **GitHub:** [github.com/5alafawyyy](https://github.com/5alafawyyy)
-- **WhatsApp:** [+201026701059](https://wa.me/+201026701059)
+## Personal Details
+Military status: Completed · Languages: Arabic (native), English (professional)
