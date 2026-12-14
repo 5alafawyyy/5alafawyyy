@@ -7,7 +7,7 @@
     <a href="https://www.linkedin.com/in/ahmedkhallaf98"><img src="https://img.shields.io/badge/LinkedIn-Ahmed_Khallaf-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn: Ahmed Khallaf" /></a>
     <a href="mailto:ahmedkhallaf1098@gmail.com"><img src="https://img.shields.io/badge/Email-ahmedkhallaf1098%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email: ahmedkhallaf1098@gmail.com" /></a>
     <a href="https://pub.dev/packages/flutter_svga"><img src="https://img.shields.io/pub/v/flutter_svga?style=flat-square&logo=dart&label=pub.dev%20%7C%20flutter_svga&color=0175C2" alt="pub.dev: flutter_svga" /></a>
-    <a href="https://5alafawyyy.github.io"><img src="https://img.shields.io/badge/Portfolio-5alafawyyy.github.io-1E293B?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio: 5alafawyyy.github.io" /></a>
+    <a href="https://5alafawyyy.com"><img src="https://img.shields.io/badge/Portfolio-5alafawyyy.github.io-1E293B?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio: 5alafawyyy.com" /></a>
     <a href="https://x.com/Ahmed__Khallaf"><img src="https://img.shields.io/badge/X-@Ahmed____Khallaf-000000?style=flat-square&logo=x&logoColor=white" alt="X: @Ahmed__Khallaf" /></a>
   </p>
 </div>
